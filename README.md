@@ -2,17 +2,18 @@
 
 用 Windows 电脑自带或外接的摄像头，靠头部移动光标，用手势或单眼眨眼点击，也可以触发常用快捷键。不需要专用体感设备，识别在本机运行。
 
-> **发布状态：公开下载尚未开放。** 正式发布后，请到 [GitHub Releases](https://github.com/Bob-Bo1/CamPilot/releases) 下载 Windows x64 ZIP。本页面不是可执行程序，也不包含源码下载。
+> **[下载 CamPilot Windows x64 ZIP](https://github.com/Bob-Bo1/CamPilot/releases/download/v0.1.0-preview.1/CamPilot_Windows_x64.zip)**（首个公开预览版，约 181 MiB）。也可以打开 [版本发布页](https://github.com/Bob-Bo1/CamPilot/releases/tag/v0.1.0-preview.1) 查看校验文件和第三方组件说明。
 
 ## 使用前准备
 
 - **系统与硬件：** Windows x64；建议先在 Windows 11 使用，其他 Windows 版本、ARM 设备和各型号摄像头未逐一验证。不需要单独安装 Python。需要 Windows 能正常读取的内置或 USB 摄像头；建议先用系统「相机」应用确认画面。
+- **运行库：** 若系统未安装 Microsoft Visual C++ x64 运行库，先从[微软官方页面](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170)下载安装最新支持的 v14 X64 Redistributable。若启动提示缺少 `VCRUNTIME140.dll` 或 `MSVCP140.dll`，也请用官方安装包修复；不要从第三方网站下载单个 DLL。
 - **相机权限：** Windows 11 打开「设置 → 隐私和安全性 → 相机」，开启「相机访问权限」和「允许桌面应用访问相机」。检查隐私盖、相机功能键，以及 OBS、会议软件、浏览器等是否占用相机。
 - **使用环境：** 摄像头尽量与脸平齐，脸和手能完整入镜；光线均匀，避免逆光。首次操作建议保留实体鼠标或键盘，先记住默认停止键 **Ctrl + Alt + Space**。
 
 ## 下载、解压和启动
 
-1. 发布后，在 Releases 的 **Assets** 下载 `CamPilot_Windows_x64.zip`，不要下载 GitHub 自动生成的 **Source code** 压缩包。
+1. 在 Releases 的 **Assets** 下载 `CamPilot_Windows_x64.zip`，不要下载 GitHub 自动生成的 **Source code** 压缩包。
 2. 右键 ZIP 选择「全部解压」。在解压后的 `CamPilot` 文件夹打开 `CamPilot.exe`，不要在 ZIP 内直接运行。请让 `_internal` 与 EXE 保持同级，不要只移动 EXE。
 3. 如果附件提供 `SHA256SUMS.txt`，可在 PowerShell 运行 `Get-FileHash -Algorithm SHA256 .\CamPilot_Windows_x64.zip` 对照校验。只从这个项目的发布页下载。
 
